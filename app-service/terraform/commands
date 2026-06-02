@@ -1,0 +1,26 @@
+// To execute all policy in single command
+
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps -i .\tfplan.json "data.azure.appservice.apps"
+
+To get OPA report
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps -i .\tfplan.json "data.azure.appservice.apps" > opa-report.txt
+//
+
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc01_https_only.rego -i .\tfplan.json "data.azure.appservice.apps.tc01_https_only"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc02_min_tls.rego -i .\tfplan.json "data.azure.appservice.apps.tc02_min_tls"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc03_http2.rego -i .\tfplan.json "data.azure.appservice.apps.tc03_http2"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc04_remote_debug_off.rego -i .\tfplan.json "data.azure.appservice.apps.tc04_remote_debug_off"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc05_managed_identity.rego -i .\tfplan.json "data.azure.appservice.apps.tc05_managed_identity"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc06_client_cert.rego -i .\tfplan.json "data.azure.appservice.apps.tc06_client_cert"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc07_auth_enabled.rego -i .\tfplan.json "data.azure.appservice.apps.tc07_auth_enabled"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc08_app_insights.rego -i .\tfplan.json "data.azure.appservice.apps.tc08_app_insights"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc09_no_plaintext_secrets.rego -i .\tfplan.json "data.azure.appservice.apps.tc09_no_plaintext_secrets"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc10_vnet_integration.rego -i .\tfplan.json "data.azure.appservice.apps.tc10_vnet_integration"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc11_ftps_only.rego -i .\tfplan.json "data.azure.appservice.apps.tc11_ftps_only"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc12_always_on.rego -i .\tfplan.json "data.azure.appservice.apps.tc12_always_on"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc13_health_check.rego -i .\tfplan.json "data.azure.appservice.apps.tc13_health_check"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc14_diagnostic_settings.rego -i .\tfplan.json "data.azure.appservice.apps.tc14_diagnostic_settings"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc15_tags_required.rego -i .\tfplan.json "data.azure.appservice.apps.tc15_tags_required"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc16_ip_restrictions.rego -i .\tfplan.json "data.azure.appservice.apps.tc16_ip_restrictions"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc17_private_endpoint.rego -i .\tfplan.json "data.azure.appservice.apps.tc17_private_endpoint"
+C:\Tools\OPA\opa.exe eval --format pretty -d ..\policy\app-service-apps\tc18_no_public_access.rego -i .\tfplan.json "data.azure.appservice.apps.tc18_no_public_access"
